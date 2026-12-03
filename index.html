@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yambele — Coming soon</title>
+  <meta name="description" content="Yambele is on its way. Leave your email to be the first to know when we launch.">
+  <meta name="theme-color" content="#0b0b10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yambele — Coming soon">
+  <meta property="og:description" content="Yambele is on its way. Be the first to know when we launch.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --fg: #14141a;
+      --muted: #5d5d6b;
+      --line: #dcdad2;
+      --accent: #e4572e;
+      --accent-fg: #fff;
+      --glow-a: #ffb48a;
+      --glow-b: #ffd98a;
+      --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b10;
+        --fg: #f2f1ec;
+        --muted: #9a9aa8;
+        --line: #26262f;
+        --accent: #ff7a50;
+        --accent-fg: #14141a;
+        --glow-a: #ff5a2e;
+        --glow-b: #7a3cff;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      background: var(--bg);
+      color: var(--fg);
+      font: 400 1rem/1.6 var(--font);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Ambient glow */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -20vmax;
+      z-index: -1;
+      background:
+        radial-gradient(40vmax 40vmax at 20% 15%, var(--glow-a), transparent 60%),
+        radial-gradient(35vmax 35vmax at 85% 80%, var(--glow-b), transparent 60%);
+      opacity: .28;
+      filter: blur(40px);
+      animation: drift 24s ease-in-out infinite alternate;
+    }
+    @keyframes drift {
+      to { transform: translate3d(3vmax, -2vmax, 0) scale(1.08); }
+    }
+
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+    .skip {
+      position: absolute; left: 1rem; top: -4rem;
+      background: var(--fg); color: var(--bg);
+      padding: .5rem .9rem; border-radius: 8px; z-index: 10;
+    }
+    .skip:focus { top: 1rem; }
+
+    header, footer {
+      width: min(100% - 2.5rem, 68rem);
+      margin-inline: auto;
+    }
+    header { padding-block: 1.75rem; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 700; letter-spacing: -.01em; text-decoration: none; }
+    .brand svg { width: 1.6rem; height: 1.6rem; }
+    .status {
+      font-size: .8125rem; color: var(--muted);
+      display: inline-flex; align-items: center; gap: .5rem;
+    }
+    .dot { width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent); animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .35; transform: scale(.8); } }
+
+    main {
+      width: min(100% - 2.5rem, 46rem);
+      margin-inline: auto;
+      padding-block: clamp(2rem, 8vh, 5rem);
+      display: flex; flex-direction: column; justify-content: center;
+      text-align: center;
+    }
+    .eyebrow {
+      align-self: center;
+      font-size: .8125rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--line); border-radius: 999px;
+      padding: .35rem .9rem;
+      backdrop-filter: blur(6px);
+    }
+    h1 {
+      margin: 1.5rem 0 1rem;
+      font-size: clamp(2.6rem, 3rem + 4vw, 5.5rem);
+      line-height: 1.02;
+      letter-spacing: -.04em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    h1 em {
+      font-style: normal;
+      background: linear-gradient(100deg, var(--accent), var(--glow-b));
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+    }
+    .lede {
+      margin: 0 auto;
+      max-width: 34rem;
+      font-size: clamp(1.05rem, 1rem + .4vw, 1.25rem);
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+
+    form {
+      margin: 2.25rem auto 0;
+      width: 100%; max-width: 30rem;
+      display: flex; gap: .5rem;
+      padding: .4rem;
+      background: color-mix(in srgb, var(--bg) 70%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+    form:focus-within { border-color: var(--accent); }
+    input[type="email"] {
+      flex: 1; min-width: 0;
+      border: 0; background: transparent; color: inherit;
+      font: inherit; padding: .65rem 1rem;
+    }
+    input[type="email"]:focus-visible { outline: none; }
+    input::placeholder { color: var(--muted); opacity: .8; }
+    button {
+      border: 0; cursor: pointer;
+      font: inherit; font-weight: 600;
+      background: var(--accent); color: var(--accent-fg);
+      padding: .65rem 1.35rem; border-radius: 999px;
+      transition: transform .15s ease, filter .15s ease;
+    }
+    button:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    button:active { transform: translateY(0); }
+    .note { margin: .9rem 0 0; font-size: .875rem; color: var(--muted); min-height: 1.4em; }
+
+    footer {
+      padding-block: 1.75rem;
+      display: flex; flex-wrap: wrap; gap: .5rem 1.5rem;
+      justify-content: space-between;
+      font-size: .875rem; color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+    footer a { text-underline-offset: 3px; }
+
+    @media (max-width: 30rem) {
+      form { flex-direction: column; border-radius: 1.25rem; }
+      button { width: 100%; }
+      input[type="email"] { text-align: center; }
+      header { flex-direction: column; gap: .5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <a class="brand" href="/" aria-label="Yambele home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M9 9l7 8 7-8M16 17v7" fill="none" stroke="var(--accent-fg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Yambele
+    </a>
+    <span class="status"><span class="dot" aria-hidden="true"></span> Launching soon</span>
+  </header>
+
+  <main id="main">
+    <p class="eyebrow">Something new is coming</p>
+    <h1>Meet <em>Yambele</em>.</h1>
+    <p class="lede">We’re putting the finishing touches on something we think you’ll love. Leave your email and we’ll let you know the moment it’s ready.</p>
+
+    <!-- Wire `action` to your form backend (Formspree, Buttondown, your server, …). -->
+    <form id="signup" action="#" method="post" novalidate>
+      <label for="email" hidden>Email address</label>
+      <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+      <button type="submit">Notify me</button>
+    </form>
+    <p class="note" id="note" role="status" aria-live="polite">No spam. One email at launch.</p>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> Yambele. All rights reserved.</span>
+    <a href="mailto:hello@yambele.com">hello@yambele.com</a>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('signup');
+    const note = document.getElementById('note');
+    form.addEventListener('submit', async (e) => {
+      const email = form.email;
+      if (!email.checkValidity()) {
+        e.preventDefault();
+        note.textContent = 'Please enter a valid email address.';
+        email.focus();
+        return;
+      }
+      // Until a real endpoint is configured, keep the page static and friendly.
+      if (form.getAttribute('action') === '#') {
+        e.preventDefault();
+        note.textContent = 'Thanks! You’re on the list.';
+        form.reset();
+      }
+    });
+  </script>
+</body>
+</html>
