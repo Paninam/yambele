@@ -1,0 +1,42 @@
+---
+import { site } from '../data/site';
+const { verein, ug, registerCourt, address, contact } = site;
+---
+
+<footer class="footer" style="background:#08404A;color:#FFFFFF">
+  <div class="wrap" style="padding-top:64px;padding-bottom:32px;display:flex;flex-direction:column;gap:40px">
+    <div class="grid4" style="gap:32px;align-items:start">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:19px">{site.name}</span>
+        <span style="font-size:14px;line-height:1.55;color:#C9DADD">Ankommen, Bleiben und faire Vermittlung für internationale Pflege-Azubis. Aus Hof – für Oberfranken und darüber hinaus.</span>
+      </div>
+      <nav aria-label="Seiten" style="display:flex;flex-direction:column;gap:8px;font-size:15px">
+        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9">SEITEN</span>
+        <a href="/ankommen-und-bleiben/">Ankommen &amp; Bleiben</a>
+        <a href="/so-funktionierts/">So funktioniert’s</a>
+        <a href="/ueber-uns/">Über uns &amp; Netzwerk</a>
+        <a href="/peer-netzwerk/">Peer-to-Peer-Netzwerk</a>
+        <a href="/fuer-betriebe/">Für Betriebe</a>
+        <a href="/fuer-bewerber/">Für Bewerber / <span lang="en">Applicants</span></a>
+      </nav>
+      <nav aria-label="Rechtliches" style="display:flex;flex-direction:column;gap:8px;font-size:15px">
+        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9">RECHTLICHES</span>
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutzerklärung</a>
+        <a href="/satzung/">Satzung &amp; Satzungszweck</a>
+      </nav>
+      <div style="display:flex;flex-direction:column;gap:8px;font-size:15px;color:#C9DADD">
+        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9">KONTAKT</span>
+        <span class="ph">{contact.email}</span>
+        <span class="ph">{contact.phone}</span>
+      </div>
+    </div>
+    <div style="border-top:1px solid #2C6570;padding-top:20px;font-size:13px;color:#C9DADD;display:flex;flex-wrap:wrap;gap:8px 24px">
+      <span><span class="ph">{verein.name}</span> e. V. · VR <span class="ph">{verein.register}</span></span>
+      <span>YaMbele <span class="ph">{ug.name}</span> UG (haftungsbeschränkt) · HRB <span class="ph">{ug.register}</span></span>
+      <span>Vorstand: <span class="ph">{verein.board}</span> · Geschäftsführung UG: <span class="ph">{ug.management}</span></span>
+      <span>Registergericht: <span class="ph">{registerCourt}</span></span>
+      <span><span class="ph">{address}</span></span>
+    </div>
+  </div>
+</footer>

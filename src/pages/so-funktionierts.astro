@@ -1,0 +1,244 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="So funktioniert’s"
+  description="Alles auf einer Seite: der ganze Weg in acht Schritten, wer was zahlt, was wir nie tun, rechtlicher Rahmen und häufige Fragen."
+>
+
+<!-- Kopf -->
+<section class="sec" style="padding-top:80px;padding-bottom:56px">
+<div class="wrap" style="display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">So funktioniert YaMbele</p>
+<h1 class="h1" style="max-width:940px">Alles, was Sie wissen müssen. Auf einer Seite.</h1>
+<p class="lead" style="max-width:860px">Wer wir sind, was wir tun, wer was bezahlt und was wir nie tun. Lesen Sie von oben nach unten oder springen Sie direkt zu Ihrer Frage.</p>
+<nav aria-label="Inhalt dieser Seite" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px">
+<a class="chipx" href="#kurz">In 30 Sekunden</a><a class="chipx" href="#wer">Wer wir sind</a><a class="chipx" href="#weg">Der ganze Weg</a><a class="chipx" href="#geld">Wer zahlt was</a><a class="chipx" href="#nie">Was wir nie tun</a><a class="chipx" href="#recht">Rechtlicher Rahmen</a><a class="chipx" href="#begriffe">Begriffe</a><a class="chipx" href="#fragen">Fragen &amp; Antworten</a><a class="chipx" href="#ansprechpartner">Ansprechpartner</a>
+</nav>
+</div>
+</section>
+
+<!-- In 30 Sekunden -->
+<section id="kurz" class="sec" style="background:var(--petrol);color:#FFFFFF;padding:72px 0">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:880px">
+<p class="eyebrow" style="color:#F2C46B">In 30 Sekunden</p>
+<h2 class="h2">Junge Menschen aus Kenia lernen in Deutschland Pflege. Wir sorgen dafür, dass sie ankommen und bleiben.</h2>
+</div>
+<div class="grid3" style="gap:16px">
+<div class="kbox"><span class="klbl">Wer</span><strong>Ein gemeinnütziger Verein und eine kleine Vermittlungsgesellschaft, beide mit Sitz in Hof.</strong></div>
+<div class="kbox"><span class="klbl">Was</span><strong>Ankommen &amp; Bleiben für jeden Betrieb – und Vermittlung aus Kenia auf Bestellung.</strong></div>
+<div class="kbox"><span class="klbl">Für wen</span><strong>Für Bewerber aus Kenia und für Pflegeheime, Pflegedienste und Kliniken mit Ausbildungsplätzen.</strong></div>
+<div class="kbox"><span class="klbl">Wo</span><strong>Start im Hofer Land, dann Oberfranken und darüber hinaus.</strong></div>
+<div class="kbox"><span class="klbl">Was es kostet</span><strong>Bewerber: 0 €, im Kurs sogar mit Zuschuss. Betriebe: Ankommen-Paket <span class="ph">{site.prices.annual}</span>/Jahr oder Vermittlung <span class="ph">{site.prices.placement}</span>.</strong></div>
+<div class="kbox"><span class="klbl">Warum wir</span><strong>Wir sitzen vor Ort, Buddys aus der Community helfen, und die letzte Rate gibt es erst, wenn der Azubi bleibt.</strong></div>
+</div>
+</div>
+</section>
+
+<!-- Wer wir sind -->
+<section id="wer" class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Wer wir sind</p>
+<h2 class="h2">Zwei Teile, eine Aufgabe.</h2>
+<p class="lead">Ankommen und Vermitteln sind bei uns bewusst getrennt. So bleibt der Verein gemeinnützig, und die Vermittlung ist ein klares Geschäft mit klaren Preisen.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:24px;align-items:stretch">
+<div class="card" style="border:2px solid var(--gold);display:flex;flex-direction:column;gap:14px">
+<span class="tagx" style="background:var(--goldSoft);color:#6B4A0C">Gemeinnützig</span>
+<h3 class="h3" style="font-size:26px"><span class="ph">[Name des Vereins]</span> e. V.</h3>
+<p class="muted" style="margin:0">Sitz: Hof · Vereinsregister <span class="ph">[Amtsgericht, VR-Nr.]</span></p>
+<ul class="lst">
+<li><b>Aufgabe:</b> Ankommen und Bleiben. Buddy-Netzwerk, Hilfe bei Behörden und Wohnung, Community, Krisengespräche.</li>
+<li><b>Mitglieder:</b> Pflegeeinrichtungen, Privatpersonen, Fördermitglieder.</li>
+<li><b>Geld:</b> Beiträge, Spenden, Fördermittel für Bildung und Integration.</li>
+<li><b>Vermittelt nicht</b> und stellt keine Rechnungen für Vermittlung.</li>
+</ul>
+</div>
+<div class="card" style="border:2px solid var(--petrol);display:flex;flex-direction:column;gap:14px">
+<span class="tagx" style="background:var(--petrolSoft);color:var(--petrol2)">Vermittlung</span>
+<h3 class="h3" style="font-size:26px">YaMbele <span class="ph">[Firmenname]</span> UG (haftungsbeschränkt)</h3>
+<p class="muted" style="margin:0">Sitz: Hof · Handelsregister <span class="ph">[Amtsgericht, HRB-Nr.]</span></p>
+<ul class="lst">
+<li><b>Aufgabe:</b> Ankommen-Paket für Betriebe; bei Vermittlung zusätzlich Auswahl in Kenia, Deutschkurs bis B1, Visum, Anreise.</li>
+<li><b>Vertragspartner:</b> der Ausbildungsbetrieb. Nie der Bewerber.</li>
+<li><b>Geld:</b> Paketpreis je Azubi und Jahr oder Pauschale je Vermittlung, gezahlt vom Betrieb.</li>
+<li><b>Gesellschafter:</b> <span class="ph">[Namen, Rollen]</span></li>
+</ul>
+</div>
+</div>
+<div class="card" style="background:var(--sand);border:0;display:flex;flex-direction:column;gap:14px">
+<h3 class="h3">Wie beide zusammenarbeiten</h3>
+<div class="flow">
+<div class="fnode" style="background:var(--petrol);color:#fff">Betrieb</div><div class="farrow">Pauschale →</div>
+<div class="fnode" style="background:var(--petrolSoft);color:var(--petrol2)">UG: Auswahl, Deutsch, Visum</div><div class="farrow">Azubi kommt an →</div>
+<div class="fnode" style="background:var(--goldSoft);color:#6B4A0C">Verein: Buddys aus der Community</div>
+</div>
+<p class="muted" style="margin:0;font-size:15px">Getrennte Konten, getrennte Verträge. Leistungen zwischen Verein und UG werden zu Marktpreisen abgerechnet. Fördergeld des Vereins finanziert nie die Vermittlung.</p>
+</div>
+<div class="grid4">
+<div class="card" style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><div class="photo" style="width:96px;height:96px;border-radius:50%;padding:8px;font-size:12px">Foto</div><strong><span class="ph">[Name]</span></strong><span class="muted" style="font-size:15px">Kenia-Netzwerk &amp; Auswahl</span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><div class="photo" style="width:96px;height:96px;border-radius:50%;padding:8px;font-size:12px">Foto</div><strong><span class="ph">[Name]</span></strong><span class="muted" style="font-size:15px">Betriebe &amp; Verträge</span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><div class="photo" style="width:96px;height:96px;border-radius:50%;padding:8px;font-size:12px">Foto</div><strong><span class="ph">[Name]</span></strong><span class="muted" style="font-size:15px">Vorstand Verein</span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><div class="photo" style="width:96px;height:96px;border-radius:50%;padding:8px;font-size:12px">Foto</div><strong><span class="ph">[Name]</span></strong><span class="muted" style="font-size:15px">Koordination in Kenia</span></div>
+</div>
+</div>
+</section>
+
+<!-- Der ganze Weg -->
+<section id="weg" class="sec" style="background:var(--tint)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Was wir tun</p>
+<h2 class="h2">Der ganze Weg in acht Schritten.</h2>
+<p class="lead">Beispiel für einen Ausbildungsstart am 1. September 2027. Bei jedem Schritt steht, wer zuständig ist und wer zahlt.</p>
+</div>
+<ol class="steps">
+<li class="step"><span class="snum">1</span><div class="sbody"><div class="smeta"><span class="when">Ab Herbst 2026</span><span class="who ug">UG + Partnerschule</span><span class="pay">Bewerber zahlt 0 €</span></div><h3 class="h3">Informieren &amp; bewerben</h3><p>Infoabende an lizenzierten Partnerschulen in Kenia und online. Wer Interesse hat, macht den kostenlosen Bewerbungs-Check auf dieser Website. Voraussetzung: Schulabschluss (KCSE) <span class="ph">[Mindestnote]</span> oder eine Pflegequalifikation.</p></div></li>
+<li class="step"><span class="snum">2</span><div class="sbody"><div class="smeta"><span class="when">Nov 2026 – Jan 2027</span><span class="who ug">UG</span><span class="pay">UG trägt die Kosten</span></div><h3 class="h3">Faire Auswahl</h3><p>Gespräch, Motivation, Eignungstest, Prüfung der Dokumente. Wer passt, bekommt einen Platz im Deutschkurs. Niemand muss dafür etwas bezahlen, unterschreiben oder hinterlegen.</p></div></li>
+<li class="step"><span class="snum">3</span><div class="sbody"><div class="smeta"><span class="when">rund 35 Wochen (mit A2: rund 24)</span><span class="who ug">UG + Goethe-Institut</span><span class="pay">Betrieb: Rate 1 (40 %) bei Reservierung</span></div><h3 class="h3">Deutsch bis B1</h3><p>Der Kurs startet erst, wenn ein Betrieb einen Platz reserviert hat. Intensivkurs in Nairobi bis zum Goethe-Zertifikat B1, mit einem Unterhaltszuschuss von <span class="ph">{site.prices.fee}</span> im Monat. Ohne B1 reist niemand ein.</p></div></li>
+<li class="step"><span class="snum">4</span><div class="sbody"><div class="smeta"><span class="when">Feb – Mär 2027</span><span class="who ug">UG + Betrieb</span><span class="pay">Vertrag direkt mit dem Betrieb</span></div><h3 class="h3">Kennenlernen &amp; Ausbildungsvertrag</h3><p>Online-Gespräche zwischen Bewerber und Betrieb. Der Betrieb wählt selbst aus und schließt den Ausbildungsvertrag direkt mit dem Azubi. Wir vermitteln, wir stellen nicht an.</p></div></li>
+<li class="step"><span class="snum">5</span><div class="sbody"><div class="smeta"><span class="when">Mär – Jul 2027</span><span class="who ug">UG + Ausländerbehörde</span><span class="pay">Betrieb: Rate 2 (40 %) bei Visum</span></div><h3 class="h3">Zeugnisbewertung &amp; Visum</h3><p>Das Schulzeugnis wird in Deutschland bewertet. Über das beschleunigte Fachkräfteverfahren (§ 81a AufenthG) kommt das Visum in rund 2 statt 4 bis 8 Wochen.</p></div></li>
+<li class="step"><span class="snum">6</span><div class="sbody"><div class="smeta"><span class="when">August 2027</span><span class="who ve">Verein + Buddy</span><span class="pay">Betrieb: Kaution / Erstausstattung</span></div><h3 class="h3">Anreise &amp; Ankommen</h3><p>Abholung, Wohnung, Anmeldung, Bankkonto, Krankenkasse, Sprachkurs beim BAMF. Ein Buddy aus der Community kennt den Ort und ist ab Tag eins da.</p></div></li>
+<li class="step"><span class="snum">7</span><div class="sbody"><div class="smeta"><span class="when">1.9.2027 – 2030</span><span class="who ve">Verein + Betrieb + Pflegeschule</span><span class="pay">Betrieb: Rate 3 (20 %) nach Probezeit</span></div><h3 class="h3">Drei Jahre Ausbildung</h3><p>Generalistische Ausbildung zur Pflegefachfrau oder zum Pflegefachmann mit Vergütung. Wir bleiben im ersten Jahr eng dran und danach ansprechbar: Lernhilfe, Krisengespräche, Treffen der Community.</p></div></li>
+<li class="step"><span class="snum">8</span><div class="sbody"><div class="smeta"><span class="when">ab 2030</span><span class="who ve">Verein</span><span class="pay">kostenfrei</span></div><h3 class="h3">Examen &amp; Bleiben</h3><p>Nach dem Examen sind die Azubis Pflegefachkräfte. Viele werden selbst Buddys für den nächsten Jahrgang. So wächst das Netzwerk.</p></div></li>
+</ol>
+</div>
+</section>
+
+<!-- Wer zahlt was -->
+<section id="geld" class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Wer zahlt was</p>
+<h2 class="h2">Offen, vollständig, ohne Kleingedrucktes.</h2>
+</div>
+<div style="overflow-x:auto"><table class="tbl">
+<thead><tr><th>Wer</th><th>Zahlt was</th><th>Wann</th><th>Wofür</th></tr></thead>
+<tbody>
+<tr><td><b>Bewerber / Azubi</b></td><td><b style="color:#2E7D5B">0 € an uns oder unsere Partner</b></td><td>nie</td><td>Gesetzlich verboten (§ 296a SGB III) und bei uns ohnehin ausgeschlossen. Der Azubi zahlt nur seine eigene Miete und sein Leben aus der Ausbildungsvergütung.</td></tr>
+<tr><td><b>Ausbildungsbetrieb</b></td><td>Pauschale <span class="ph">[Betrag]</span> € netto je Azubi</td><td>40 % bei Vertrag · 40 % bei Visum · 20 % nach der Probezeit</td><td>Auswahl, Deutschkurs bis B1, Prüfung, Visum, Flug, Ankunft. Alles drin, keine Extras.</td></tr>
+<tr><td><b>Ausbildungsbetrieb</b></td><td>Ankommen-Paket <span class="ph">{site.prices.annual}</span> je Azubi und Jahr</td><td>je Ausbildungsjahr</td><td>Buddy, Behörden, Wohnung, Krisen- und Lernhilfe, Quartalsbericht. Auch für selbst rekrutierte Azubis. Bei Vermittlung im 1. Jahr inklusive.</td></tr>
+<tr><td><b>YaMbele</b> (aus der Pauschale)</td><td>Unterhaltszuschuss <span class="ph">{site.prices.fee}</span>/Monat an Kandidaten</td><td>während des Kurses</td><td>Damit nicht nur Kandidaten mit Geld den Kurs schaffen.</td></tr>
+<tr><td><b>Pflegeausbildungsfonds</b></td><td>Ausbildungsvergütung und Praxisanleitung</td><td>laufend, über den Betrieb</td><td>Weitgehend refinanziert nach §§ 26, 27 PflBG.</td></tr>
+<tr><td><b>BAMF</b></td><td>Berufssprachkurse</td><td>während der Ausbildung</td><td>Für Azubis kostenlos.</td></tr>
+<tr><td><b>Mitglieder &amp; Förderer</b></td><td>Beiträge, Spenden</td><td>freiwillig</td><td>Buddy-Netzwerk und Integration im Verein. Eine Zusammenarbeit hängt nie davon ab.</td></tr>
+</tbody></table></div>
+<div class="card" style="background:var(--petrolSoft);border:0;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:6px"><h3 class="h3">Warum die letzte Rate erst nach der Probezeit kommt</h3><p class="muted" style="margin:0">Uns geht es nicht um einen besetzten Platz, sondern um einen Azubi, der bleibt. Bricht jemand in der Probezeit ab, schlagen wir kostenfrei eine Nachbesetzung vor.</p></div>
+<a class="btn btn-petrol" href="/fuer-betriebe/">Angebot für Betriebe</a>
+</div>
+</div>
+</section>
+
+<!-- Was wir nie tun -->
+<section id="nie" class="sec" style="background:var(--terraSoft)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Unsere Grenzen</p>
+<h2 class="h2" style="color:#5E2614">Was wir nie tun.</h2>
+</div>
+<div class="grid3" style="gap:16px">
+<div class="never"><strong>Kein Geld von Bewerbern.</strong><span>Keine Gebühren, keine Darlehen, keine „Kursgebühren“ – auch nicht über Partnerschulen.</span></div>
+<div class="never"><strong>Keine Rückzahlungsklauseln.</strong><span>Wer abbricht, schuldet uns nichts. Niemand wird mit Schulden festgehalten.</span></div>
+<div class="never"><strong>Keine Einreise ohne B1.</strong><span>Wer ohne Sprache ankommt, scheitert. Das tun wir niemandem an.</span></div>
+<div class="never"><strong>Keine Anwerbung aus Schutzlisten-Ländern.</strong><span>Länder auf der WHO-Liste zu § 38 BeschV sind tabu. Kenia steht nicht darauf.</span></div>
+<div class="never"><strong>Keine Leiharbeit.</strong><span>Der Azubi ist beim Betrieb angestellt, nicht bei uns.</span></div>
+<div class="never"><strong>Keine Weitergabe von Daten ohne Zustimmung.</strong><span>Bewerberdaten gehen nur mit Einwilligung an einen Betrieb.</span></div>
+</div>
+</div>
+</section>
+
+<!-- Rechtlicher Rahmen -->
+<section id="recht" class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Rechtlicher Rahmen</p>
+<h2 class="h2">Worauf wir uns stützen.</h2>
+<p class="muted" style="margin:0">Stand: <span class="ph">[Datum der letzten Prüfung]</span>. Keine Rechtsberatung.</p>
+</div>
+<div class="grid2" style="gap:16px">
+<div class="law"><b>§ 296a SGB III</b><span>Für Ausbildungsvermittlung darf nur der Arbeitgeber zahlen.</span></div>
+<div class="law"><b>§ 297 SGB III</b><span>Vereinbarungen, mit denen Bewerber doch zahlen, sind unwirksam.</span></div>
+<div class="law"><b>§ 38 BeschV / WHO-Liste</b><span>Kenia steht nicht auf der Liste. Private Anwerbung in die Pflege ist zulässig.</span></div>
+<div class="law"><b>Migrationsabkommen Deutschland–Kenia</b><span>Seit 13. September 2024, ausdrücklich auch für Ausbildung.</span></div>
+<div class="law"><b>§ 81a AufenthG</b><span>Beschleunigtes Fachkräfteverfahren: Visum in rund 2 Wochen.</span></div>
+<div class="law"><b>§§ 26, 27 PflBG</b><span>Pflegeausbildungsfonds refinanziert Vergütung und Praxisanleitung.</span></div>
+<div class="law"><b>Gütezeichen „Faire Anwerbung Pflege Deutschland“</b><span>Ab 1.1.2027 auch für Azubis. Status bei uns: <span class="ph">[beantragt am … / verliehen am …]</span></span></div>
+<div class="law"><b>Gewerbe statt Erlaubnis</b><span>Private Vermittlung braucht seit 2002 keine Erlaubnis, nur eine Gewerbeanmeldung. In Kenia arbeiten wir nur mit lizenzierten Partnern.</span></div>
+</div>
+</div>
+</section>
+
+<!-- Begriffe -->
+<section id="begriffe" class="sec" style="background:var(--sand)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Begriffe</p>
+<h2 class="h2">Kurz erklärt.</h2>
+</div>
+<dl class="gloss">
+<div><dt>B1</dt><dd>Mittleres Sprachniveau: Man versteht Alltag und Arbeit, kann erzählen und nachfragen. Mindestens nötig für den Start.</dd></div>
+<div><dt>KCSE</dt><dd>Kenya Certificate of Secondary Education, der kenianische Schulabschluss nach der Sekundarschule.</dd></div>
+<div><dt>Generalistische Pflegeausbildung</dt><dd>Drei Jahre, Abschluss als Pflegefachfrau oder Pflegefachmann. Gilt für Altenpflege, Krankenhaus und Kinderkrankenpflege.</dd></div>
+<div><dt>Ausbildung vs. Anerkennung</dt><dd>Ausbildung: man lernt den Beruf neu in Deutschland. Anerkennung: ein Abschluss aus Kenia wird als gleichwertig geprüft.</dd></div>
+<div><dt>Träger</dt><dd>Die Organisation hinter Heimen, Diensten oder Kliniken, oft auch der Ausbildungsbetrieb.</dd></div>
+<div><dt>Buddy</dt><dd>Jemand aus der Community, der den Weg schon gegangen ist und neuen Azubis im Alltag hilft.</dd></div>
+<div><dt>Pflegeausbildungsfonds</dt><dd>Landesfonds, aus dem die Kosten der Pflegeausbildung refinanziert werden.</dd></div>
+<div><dt>Beschleunigtes Fachkräfteverfahren</dt><dd>Die Ausländerbehörde bereitet das Visum vor, die Botschaft entscheidet schneller.</dd></div>
+<div><dt>Probezeit</dt><dd>Die ersten Monate der Ausbildung. In dieser Zeit können beide Seiten leichter kündigen.</dd></div>
+</dl>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="fragen" class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow">Fragen &amp; Antworten</p>
+<h2 class="h2">Was Menschen uns am häufigsten fragen.</h2>
+</div>
+<div class="grid2" style="gap:40px;align-items:start">
+<div class="faq">
+<h3 class="h3" style="margin-bottom:8px">Für Bewerber</h3>
+<details open><summary>Muss ich wirklich nichts bezahlen?</summary><p>Ja. Weder uns noch einer Partnerschule. Wenn jemand in unserem Namen Geld fordert, ist das Betrug. Melde es an <span class="ph">[E-Mail]</span>.</p></details>
+<details><summary>Wer bezahlt dann meinen Deutschkurs?</summary><p>Wir. Das Geld dafür kommt am Ende von dem Betrieb, bei dem du deine Ausbildung machst.</p></details>
+<details><summary>Was verdiene ich in der Ausbildung?</summary><p>Eine Ausbildungsvergütung nach Tarif, im ersten Jahr zum Beispiel rund 1.491 € brutto. Davon zahlst du Miete und Leben.</p></details>
+<details><summary>Was passiert, wenn ich B1 nicht schaffe?</summary><p>Du reist nicht ein und schuldest niemandem etwas. Wenn es knapp ist, sprechen wir über eine Wiederholung.</p></details>
+<details><summary>Kann ich abbrechen?</summary><p>Ja. Es gibt keine Rückzahlung. Wir helfen dir aber vorher, Probleme zu lösen.</p></details>
+</div>
+<div class="faq">
+<h3 class="h3" style="margin-bottom:8px">Für Betriebe</h3>
+<details open><summary>Mit wem schließen wir welchen Vertrag?</summary><p>Den Ausbildungsvertrag schließen Sie direkt mit dem Azubi. Den Vermittlungsvertrag schließen Sie mit der YaMbele UG. Mit dem Verein können Sie Mitglied werden, müssen aber nicht.</p></details>
+<details><summary>Was ist in der Pauschale enthalten?</summary><p>Auswahl, Deutschkurs bis B1 mit Unterhaltszuschuss, Prüfung, Zeugnisbewertung, Visum, Flug, Ankunft und das Ankommen-Paket im 1. Jahr. Nicht enthalten: Kaution, Erstausstattung und 411 € Behördengebühr.</p></details>
+<details><summary>Was, wenn der Azubi in der Probezeit abbricht?</summary><p>Die letzte Rate entfällt, und wir schlagen kostenfrei eine Nachbesetzung vor.</p></details>
+<details><summary>Wie lange dauert es bis zum Start?</summary><p>Rund 9 bis 12 Monate ab Ihrer Zusage. Für den 1. September sollten Sie bis Februar zusagen.</p></details>
+<details><summary>Können wir mit anderen Einrichtungen sprechen?</summary><p>Ja. Wir stellen gern den Kontakt zu Häusern her, in denen kenianische Azubis schon lernen.</p></details>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Ansprechpartner -->
+<section id="ansprechpartner" class="sec" style="background:var(--petrol2);color:#FFFFFF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:840px">
+<p class="eyebrow" style="color:#F2C46B">Ansprechpartner</p>
+<h2 class="h2">Wer ist wofür da?</h2>
+</div>
+<div class="grid4">
+<div class="cbox"><b>Bewerbung &amp; Kenia</b><span class="ph">[Name]</span><span class="ph">[E-Mail · WhatsApp]</span></div>
+<div class="cbox"><b>Betriebe &amp; Verträge</b><span class="ph">[Name]</span><span class="ph">[E-Mail · Telefon]</span></div>
+<div class="cbox"><b>Ankommen &amp; Buddys</b><span class="ph">[Name]</span><span class="ph">[E-Mail · Telefon]</span></div>
+<div class="cbox"><b>Beschwerdestelle</b><span>extern, nicht bei YaMbele</span><span class="ph">[Name · E-Mail]</span></div>
+</div>
+</div>
+</section>
+
+<script>
+  import '../scripts/forms.ts';
+</script>
+</Base>

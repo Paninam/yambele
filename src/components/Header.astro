@@ -1,0 +1,62 @@
+---
+import { site } from '../data/site';
+
+const path = Astro.url.pathname;
+const links = [
+  { href: '/', label: 'Start' },
+  { href: '/ueber-uns/', label: 'Über uns' },
+  { href: '/ankommen-und-bleiben/', label: 'Ankommen & Bleiben' },
+  { href: '/so-funktionierts/', label: 'So funktioniert’s' },
+  { href: '/fuer-betriebe/', label: 'Für Betriebe' },
+  { href: '/fuer-bewerber/', label: 'Für Bewerber · ', en: 'Applicants' },
+];
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+
+<header class="nav site-header">
+  <div class="wrap site-header__bar">
+    <a href="/" class="brand">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="11" fill="#0D5562"></rect>
+        <path d="M12 11 L21 20 L12 29" fill="none" stroke="#D4A23C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M20 11 L29 20 L20 29" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">{site.name}</span>
+        <span class="brand__tag">{site.tagline}</span>
+      </span>
+    </a>
+
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-btn__bars" aria-hidden="true"></span>
+      Menü
+    </button>
+
+    <nav id="site-nav" aria-label="Hauptmenü" class="site-nav">
+      {links.map((l) => (
+        <a class="lnk" href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>
+          {l.label}{l.en && <span lang="en">{l.en}</span>}
+        </a>
+      ))}
+      <slot name="extra" />
+      <a class="btn btn-petrol btn-sm" href="/fuer-betriebe/#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.menu-btn');
+  const nav = document.getElementById('site-nav');
+  btn?.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    nav?.classList.toggle('is-open', open);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav?.classList.contains('is-open')) {
+      nav.classList.remove('is-open');
+      btn?.setAttribute('aria-expanded', 'false');
+      btn?.focus();
+    }
+  });
+</script>
