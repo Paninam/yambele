@@ -7,10 +7,18 @@ import { site } from '../data/site';
   title="Für Bewerber – Applicants"
   description="Pflege lernen in Deutschland. Du zahlst nie. Learn nursing in Germany – you never pay. Deutsch / English."
 >
-  <div slot="nav-extra" class="lang-toggle" role="group" aria-label="Sprache / Language">
-    <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
-    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-  </div>
+  <script is:inline slot="head">
+    // Pick the language before first paint (no flash): ?lang= > saved choice > browser language. Default German.
+    (function () {
+      var l = new URLSearchParams(location.search).get('lang');
+      if (l !== 'de' && l !== 'en') { try { l = localStorage.getItem('ym-lang'); } catch (e) {} }
+      if (l !== 'de' && l !== 'en') {
+        var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'de';
+        l = /^de(\b|-)/i.test(n) ? 'de' : 'en';
+      }
+      document.documentElement.dataset.uiLang = l;
+    })();
+  </script>
 
 <div data-lang="de" lang="de">
 <div>
@@ -100,7 +108,7 @@ import { site } from '../data/site';
 </div>
 </div>
 
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en">
 <div lang="en">
 <section class="sec" style="padding-top:72px;padding-bottom:40px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:20px;max-width:900px;margin:0">

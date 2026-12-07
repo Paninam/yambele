@@ -45,6 +45,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta name="twitter:card" content="summary" />
 
+    <slot name="head" />
     <script is:inline>
       document.documentElement.classList.add('js');
     </script>
@@ -52,9 +53,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <body>
     <a class="skip" href="#main">Zum Inhalt springen</a>
     <div class="ym">
-      <Header>
-        <slot name="nav-extra" slot="extra" />
-      </Header>
+      <Header />
       <main id="main">
         <slot />
       </main>

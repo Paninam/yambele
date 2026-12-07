@@ -10,6 +10,8 @@ const links = [
   { href: '/fuer-betriebe/', label: 'Für Betriebe' },
   { href: '/fuer-bewerber/', label: 'Für Bewerber · ', en: 'Applicants' },
 ];
+// Only the applicants page has English content; elsewhere EN links there.
+const hasEnglish = path.startsWith('/fuer-bewerber');
 const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 ---
 
@@ -38,7 +40,19 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
           {l.label}{l.en && <span lang="en">{l.en}</span>}
         </a>
       ))}
-      <slot name="extra" />
+      <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+        {hasEnglish ? (
+          <>
+            <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
+            <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          </>
+        ) : (
+          <>
+            <a href={path} aria-pressed="true" aria-current="true" lang="de" hreflang="de">DE</a>
+            <a href="/fuer-bewerber/?lang=en" aria-pressed="false" lang="en" hreflang="en">EN</a>
+          </>
+        )}
+      </div>
       <a class="btn btn-petrol btn-sm" href="/fuer-betriebe/#kontakt">Kontakt</a>
     </nav>
   </div>
