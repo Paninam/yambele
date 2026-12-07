@@ -6,4 +6,6 @@ export default defineConfig({
   output: 'static',
   build: { format: 'directory' },
   trailingSlash: 'always',
+  // Start loading a page when its link is hovered/focused, so menu clicks feel instant.
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
 });
