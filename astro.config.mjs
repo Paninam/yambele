@@ -1,8 +1,8 @@
 import { defineConfig } from 'astro/config';
 
-// TODO: set `site` to the real domain once it is known.
+// Production domain (used for canonical URLs).
 export default defineConfig({
-  site: 'https://yambele.example',
+  site: 'https://yambele-network.de',
   output: 'static',
   build: { format: 'directory' },
   trailingSlash: 'always',
