@@ -1,0 +1,427 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="YaMbele Network – Ankommen & Bleiben für Pflege-Azubis"
+  description="Begleitung für internationale Pflege-Azubis: Buddy, Behörden, Wohnung, Krisenhilfe. Auf Wunsch faire Vermittlung aus Kenia – mit offenen Preisen. Aus Hof, für Oberfranken."
+  titleEn="YaMbele Network – Arriving & Staying for nursing trainees"
+  descriptionEn="Support for international nursing trainees: buddy, authorities, housing, crisis help. On request, fair placement from Kenya – with open prices. From Hof, for Upper Franconia."
+>
+<div data-lang="de" lang="de">
+<!-- Hero -->
+<section class="sec" style="padding-top:72px;padding-bottom:88px">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">Ankommen &amp; Bleiben · aus Hof</p>
+<h1 class="h1">Ihre Azubis kommen an. Und sie bleiben.</h1>
+<p style="margin:0;font-size:22px;line-height:1.4;font-weight:600;color:var(--petrol)">Begleitung für internationale Pflege-Azubis – egal, wer sie gefunden hat.</p>
+<p class="lead">Viele Azubis scheitern nicht auf Station, sondern an Behörden, Wohnung und Einsamkeit. Genau dort helfen unsere Buddys aus der Community. Und wenn Sie Azubis aus Kenia suchen, vermitteln wir – auf Bestellung, mit offenen Preisen.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
+<a class="btn btn-petrol" href="/ankommen-und-bleiben/">Ankommen-Paket ansehen</a>
+<a class="btn btn-terra" href="/fuer-bewerber/">Für Bewerber / <span lang="en">Applicants</span></a>
+</div>
+<p class="muted" style="margin:0;font-size:14px">Bewerber zahlen nie. Betriebe sehen jeden Preis vorab.</p>
+</div>
+<div class="photo" role="img" aria-label="Platzhalter für ein Foto" style="flex:1 1 440px;min-height:460px">Foto: Patin aus der kenianischen Community holt eine neue Auszubildende am Bahnhof ab (echtes Foto, mit schriftlicher Einwilligung)</div>
+</div>
+</section>
+
+<!-- Nachweis-Leiste -->
+<section aria-label="Auf einen Blick" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#FFFFFF">
+<div class="wrap" style="padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:24px;flex:1 1 680px;min-width:0">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1"><span class="ph">[x]</span></span><span class="muted" style="font-size:15px">Azubis in Ausbildung</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1"><span class="ph">[x]</span></span><span class="muted" style="font-size:15px">Partner-Einrichtungen</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1"><span class="ph">[x]</span></span><span class="muted" style="font-size:15px">lokale Supporter</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1;color:var(--petrol)">0 €</span><span class="muted" style="font-size:15px">zahlen Bewerber. Immer.</span></div>
+</div>
+<div style="display:flex;gap:14px;align-items:center;flex:0 1 380px;padding:14px 18px;border:1.5px dashed #9FB0B4;border-radius:14px">
+<div role="img" aria-label="Platz für das Gütezeichen" style="width:64px;height:64px;border-radius:12px;background:var(--tint);display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;line-height:1.2;color:var(--ink2);flex:none">Logo nach Verleihung</div>
+<div style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:15px;line-height:1.35">Gütezeichen „Faire Anwerbung Pflege Deutschland“</strong><span class="muted" style="font-size:13px"><span class="ph">[beantragt am … / verliehen am …]</span></span></div>
+</div>
+</div>
+</section>
+
+<!-- Bleiben -->
+<section class="sec" style="background:var(--petrol);color:#FFFFFF">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center">
+<div style="flex:0 1 360px;display:flex;flex-direction:column;gap:6px">
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(72px,9vw,112px);font-weight:800;line-height:1;color:#F2C46B">≈ 40 %</span>
+<span style="font-size:16px;color:#CFE3E7">der Pflege-Azubis in Deutschland schließen die Ausbildung nicht ab.</span>
+<span style="font-size:12px;color:#9FC2C9">Näherung, keine amtliche Quote · Destatis, 2024</span>
+</div>
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<p class="eyebrow" style="color:#F2C46B">Unser Kernversprechen</p>
+<h2 class="h2">Gewinnen ist der erste Schritt. Wir kümmern uns ums Bleiben.</h2>
+<p style="margin:0;font-size:18px;line-height:1.55;color:#DCEBEE">Abbrüche passieren selten auf Station. Sie passieren beim Amt, bei der Wohnungssuche und abends allein. Genau dort begleiten unsere Buddys – das ganze erste Jahr.</p>
+<p style="margin:0;font-size:15px;color:#CFE3E7">Unsere eigene Abschlussquote veröffentlichen wir, sobald der erste Jahrgang fertig ist: <span class="ph">[Quote, Jahrgang]</span></p>
+</div>
+</div>
+</section>
+
+<!-- Zwei Angebote -->
+<section class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:760px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Zwei Angebote für Betriebe</p>
+<h2 class="h2">Erst ankommen. Dann, wenn Sie wollen, vermitteln.</h2>
+</div>
+<div class="grid2">
+<a href="/ankommen-und-bleiben/" style="text-decoration:none;color:var(--ink);background:var(--goldSoft);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#6B4A0C">A · FÜR JEDEN BETRIEB</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;font-weight:800;line-height:1.15">Ankommen &amp; Bleiben</span>
+<span style="color:#4A3A12">Buddy, Behörden, Wohnung, Krisenhilfe und ein Bericht je Quartal. Auch für Azubis, die Sie selbst gefunden haben – aus jedem Land.</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:26px;font-weight:800"><span class="ph">{site.prices.annual}</span> <span style="font-size:15px;font-weight:600">je Azubi und Jahr</span></span>
+<span style="margin-top:auto;font-weight:700;color:var(--petrol)">Leistungen ansehen ›</span>
+</a>
+<a href="/fuer-betriebe/" style="text-decoration:none;color:#FFFFFF;background:var(--petrol);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#F2C46B">B · NUR AUF BESTELLUNG</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;font-weight:800;line-height:1.15">Vermittlung aus Kenia</span>
+<span style="color:#DCEBEE">Faire Auswahl, Deutsch bis B1 mit Unterhaltszuschuss, Visum, Anreise. Ankommen-Paket im ersten Jahr inklusive. Der Kurs startet erst, wenn Ihr Platz reserviert ist.</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:26px;font-weight:800"><span class="ph">{site.prices.placement}</span> <span style="font-size:15px;font-weight:600;color:#DCEBEE">je Azubi · 40 / 40 / 20</span></span>
+<span style="margin-top:auto;font-weight:700">Preise &amp; Ablauf ›</span>
+</a>
+</div>
+<p class="muted" style="margin:0;font-size:15px">Start 1. September 2027: nur noch wenige Plätze mit Kandidaten, die schon A2 haben. Reservierung bis <span class="ph">{site.reservationDeadline}</span>.</p>
+</div>
+</section>
+
+<!-- Drei Säulen -->
+<section class="sec" style="background:var(--tint)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:720px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Die drei Säulen</p>
+<h2 class="h2">Wofür wir stehen.</h2>
+</div>
+<div class="grid3">
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div class="icon" style="background:var(--petrolSoft);color:var(--petrol)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></div>
+<h3 class="h3">Fair &amp; offen</h3>
+<p class="muted" style="margin:0">Bewerber zahlen nie. Betriebe kennen jeden Preis vorab – ohne Kleingedrucktes.</p>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div class="icon" style="background:var(--terraSoft);color:var(--terra)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><path d="M15 14.5c3 0 6 2 6 5.5"></path></svg></div>
+<h3 class="h3">Peer-to-Peer-Integration</h3>
+<p class="muted" style="margin:0">Persönliche Paten aus der kenianischen Community, direkt in deutschen Städten.</p>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div class="icon" style="background:var(--goldSoft);color:#6B4A0C"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"></path><path d="M6 10v10h12V10"></path><path d="M10 20v-5h4v5"></path></svg></div>
+<h3 class="h3">Nachhaltige Bindung</h3>
+<p class="muted" style="margin:0">Wer vor Ort Wurzeln schlägt, bleibt. Das entlastet die Einrichtungen und hält Fachkräfte im Betrieb.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Für wen -->
+<section class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:720px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Ihr Einstieg</p>
+<h2 class="h2">Für wen wir da sind.</h2>
+</div>
+<div class="grid3">
+<a href="/fuer-betriebe/" style="text-decoration:none;color:#FFFFFF;background:var(--petrol);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:280px;box-sizing:border-box">
+<span style="font-size:14px;font-weight:600;color:#CFE3E7">Einrichtungen, Pflegeschulen, Verbände</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;line-height:1.2">Sie leiten fachlich an. Wir fangen den Alltag auf.</span>
+<span style="margin-top:auto;font-weight:600">Zur Zusammenarbeit ›</span>
+</a>
+<a href="/fuer-bewerber/" style="text-decoration:none;color:#FFFFFF;background:var(--terra);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:280px;box-sizing:border-box">
+<span style="font-size:14px;font-weight:600;color:#F8E2D8">Bewerberinnen und Bewerber aus Kenia</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;line-height:1.2">Kostenfrei begleitet – vom ersten Call bis zum Ankommen.</span>
+<span style="margin-top:auto;font-weight:600">Bewerben · <span lang="en">Apply</span> ›</span>
+</a>
+<a href="/peer-netzwerk/" style="text-decoration:none;color:var(--ink);background:var(--goldSoft);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:280px;box-sizing:border-box">
+<span style="font-size:14px;font-weight:600;color:#6B4A0C">Kenianische Community in Deutschland</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;line-height:1.2">Werde lokaler Supporter in deiner Stadt.</span>
+<span style="margin-top:auto;font-weight:600;color:var(--petrol)">Mitmachen ›</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Vier Phasen -->
+<section class="sec" style="background:var(--sand)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:760px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Begleitung in vier Phasen</p>
+<h2 class="h2">Vom ersten Call bis zum eigenen Netzwerk.</h2>
+</div>
+<ol class="grid4" style="list-style:none;margin:0;padding:0">
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--terra);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:var(--terra)">01 · Vor der Einreise</span><strong style="font-size:19px">Pre-Arrival</strong><span class="muted">Kennenlern-Calls, Erwartungen klären, Alltag und Kultur vorbereiten.</span></li>
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--petrol);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:var(--petrol)">02 · Erste 14 Tage</span><strong style="font-size:19px">Ankunft &amp; Behörden</strong><span class="muted">Abholung, Einwohnermeldeamt, Ausländerbehörde, Bank und Krankenkasse.</span></li>
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--petrol);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:var(--petrol)">03 · Monate 1–6</span><strong style="font-size:19px">Alltag &amp; Community</strong><span class="muted">Treffen vor Ort, Wohnungsfragen, Freizeit und Vereinsleben gegen Heimweh.</span></li>
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--gold);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:#6B4A0C">04 · Laufend</span><strong style="font-size:19px">Kulturelle Brücke</strong><span class="muted">Ansprechpartner bei Missverständnissen, bevor Konflikte eskalieren.</span></li>
+</ol>
+<a href="/peer-netzwerk/" style="font-weight:600">So funktioniert das Buddy-System ›</a>
+</div>
+</section>
+
+<!-- Erfahrung -->
+<section class="sec">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div class="photo" role="img" aria-label="Platzhalter für ein Foto" style="flex:1 1 400px;min-height:380px">Foto aus dem Pilotprojekt „Pflege ya Mbele“ (mit Einwilligung)</div>
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<p class="eyebrow">Erprobt in der Praxis</p>
+<h2 class="h2">Gewachsen aus „Pflege ya Mbele“.</h2>
+<p style="margin:0" class="muted">Unser Netzwerk ist aus einem regionalen Pilotprojekt in Oberfranken entstanden. Die wichtigste Lehre daraus: Fachliche Einarbeitung allein reicht nicht. Über Abbruch oder Erfolg entscheiden Behördenhilfe, eine eigene Wohnung und sozialer Anschluss.</p>
+<p style="margin:0" class="muted">Was dort funktioniert hat, bieten wir jetzt jedem Betrieb an – zuerst in Oberfranken.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px">
+<a href="/ueber-uns/" style="font-weight:600">Mehr über uns ›</a>
+<a href="https://www.frankenpost.de/inhalt.projekt-pflege-azubis-aus-kenia-fuers-hofer-land.d92c781c-609c-4d98-875c-8521fca062a9.html" style="font-weight:600">Frankenpost, 05.09.2025 ›</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Referenzen -->
+<section class="sec" style="background:var(--tint)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between">
+<div style="max-width:720px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Nachweis statt Broschüre</p>
+<h2 class="h2">Fragen Sie nicht uns. Fragen Sie die Heime.</h2>
+<p class="lead">In diesen Einrichtungen lernen kenianische Auszubildende schon heute. Wir stellen gern den Kontakt her.</p>
+</div>
+<a class="btn btn-petrol" href="/fuer-betriebe/">Kontakt zu einer Referenz</a>
+</div>
+<div class="grid3">
+<div class="card" style="display:flex;flex-direction:column;gap:10px"><div role="img" aria-label="Platzhalter für Logo der Einrichtung" style="height:48px;width:140px;border-radius:10px;background:var(--tint);border:1px dashed #9FB0B4"></div><strong style="font-size:18px"><span class="ph">[Einrichtung, Ort]</span></strong><span class="muted" style="font-size:15px"><span class="ph">[x]</span> Azubis aus Kenia seit <span class="ph">[Jahr]</span></span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px"><div role="img" aria-label="Platzhalter für Logo der Einrichtung" style="height:48px;width:140px;border-radius:10px;background:var(--tint);border:1px dashed #9FB0B4"></div><strong style="font-size:18px"><span class="ph">[Einrichtung, Ort]</span></strong><span class="muted" style="font-size:15px"><span class="ph">[x]</span> Azubis aus Kenia seit <span class="ph">[Jahr]</span></span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px"><div role="img" aria-label="Platzhalter für Logo der Einrichtung" style="height:48px;width:140px;border-radius:10px;background:var(--tint);border:1px dashed #9FB0B4"></div><strong style="font-size:18px"><span class="ph">[Einrichtung, Ort]</span></strong><span class="muted" style="font-size:15px"><span class="ph">[x]</span> Azubis aus Kenia seit <span class="ph">[Jahr]</span></span></div>
+</div>
+<p class="muted" style="margin:0;font-size:14px">Einrichtungen werden nur mit schriftlicher Zustimmung genannt.</p>
+</div>
+</section>
+
+<!-- Abschluss -->
+<section style="background:var(--petrol);color:#FFFFFF">
+<div class="wrap" style="padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h2 class="h2">Gemeinsam sorgen wir dafür, dass Pflegekräfte bleiben.</h2>
+<p style="margin:0;color:#CFE3E7;font-size:18px">Ein unverbindliches Gespräch genügt für den Anfang.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-white" href="/fuer-betriebe/">Kooperationsgespräch vereinbaren</a>
+<a class="btn btn-ghost" href="/fuer-betriebe/">Infopaket anfordern</a>
+</div>
+</div>
+</section>
+</div>
+
+<div data-lang="en" lang="en">
+<!-- Hero -->
+<section class="sec" style="padding-top:72px;padding-bottom:88px">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">Arriving &amp; Staying · from Hof</p>
+<h1 class="h1">Your trainees arrive. And they stay.</h1>
+<p style="margin:0;font-size:22px;line-height:1.4;font-weight:600;color:var(--petrol)">Support for international nursing trainees – no matter who found them.</p>
+<p class="lead">Many trainees don't fail on the ward, but on authorities, housing and loneliness. That's exactly where our buddies from the community help. And if you are looking for trainees from Kenya, we place them – on request, with open prices.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
+<a class="btn btn-petrol" href="/ankommen-und-bleiben/">View the Arrival package</a>
+<a class="btn btn-terra" href="/fuer-bewerber/">For applicants / <span lang="en">Bewerber</span></a>
+</div>
+<p class="muted" style="margin:0;font-size:14px">Applicants never pay. Employers see every price up front.</p>
+</div>
+<div class="photo" role="img" aria-label="Placeholder for a photo" style="flex:1 1 440px;min-height:460px">Photo: a mentor from the Kenyan community picks up a new trainee at the train station (real photo, with written consent)</div>
+</div>
+</section>
+
+<!-- Nachweis-Leiste -->
+<section aria-label="At a glance" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#FFFFFF">
+<div class="wrap" style="padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:24px;flex:1 1 680px;min-width:0">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1"><span class="ph">[x]</span></span><span class="muted" style="font-size:15px">trainees in training</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1"><span class="ph">[x]</span></span><span class="muted" style="font-size:15px">partner facilities</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1"><span class="ph">[x]</span></span><span class="muted" style="font-size:15px">local supporters</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;line-height:1.1;color:var(--petrol)">0 €</span><span class="muted" style="font-size:15px">paid by applicants. Always.</span></div>
+</div>
+<div style="display:flex;gap:14px;align-items:center;flex:0 1 380px;padding:14px 18px;border:1.5px dashed #9FB0B4;border-radius:14px">
+<div role="img" aria-label="Space for the quality seal" style="width:64px;height:64px;border-radius:12px;background:var(--tint);display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;line-height:1.2;color:var(--ink2);flex:none">Logo after award</div>
+<div style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:15px;line-height:1.35">Quality seal “Fair Recruitment Nursing Germany”</strong><span class="muted" style="font-size:13px"><span class="ph">[applied for on … / awarded on …]</span></span></div>
+</div>
+</div>
+</section>
+
+<!-- Bleiben -->
+<section class="sec" style="background:var(--petrol);color:#FFFFFF">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center">
+<div style="flex:0 1 360px;display:flex;flex-direction:column;gap:6px">
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(72px,9vw,112px);font-weight:800;line-height:1;color:#F2C46B">≈ 40 %</span>
+<span style="font-size:16px;color:#CFE3E7">of nursing trainees in Germany do not complete their training.</span>
+<span style="font-size:12px;color:#9FC2C9">Approximation, not an official rate · Destatis, 2024</span>
+</div>
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<p class="eyebrow" style="color:#F2C46B">Our core promise</p>
+<h2 class="h2">Winning them is the first step. We take care of keeping them.</h2>
+<p style="margin:0;font-size:18px;line-height:1.55;color:#DCEBEE">Dropouts rarely happen on the ward. They happen at the authorities, while looking for housing, and alone in the evenings. That's exactly where our buddies support – for the whole first year.</p>
+<p style="margin:0;font-size:15px;color:#CFE3E7">We will publish our own completion rate as soon as the first cohort has finished: <span class="ph">[rate, cohort]</span></p>
+</div>
+</div>
+</section>
+
+<!-- Zwei Angebote -->
+<section class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:760px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Two offers for employers</p>
+<h2 class="h2">Arrive first. Then, if you want, we place.</h2>
+</div>
+<div class="grid2">
+<a href="/ankommen-und-bleiben/" style="text-decoration:none;color:var(--ink);background:var(--goldSoft);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#6B4A0C">A · FOR EVERY EMPLOYER</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;font-weight:800;line-height:1.15">Arriving &amp; Staying</span>
+<span style="color:#4A3A12">Buddy, authorities, housing, crisis support and a report every quarter. Also for trainees you found yourself – from any country.</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:26px;font-weight:800"><span class="ph">{site.prices.annual}</span> <span style="font-size:15px;font-weight:600">per trainee and year</span></span>
+<span style="margin-top:auto;font-weight:700;color:var(--petrol)">View services ›</span>
+</a>
+<a href="/fuer-betriebe/" style="text-decoration:none;color:#FFFFFF;background:var(--petrol);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#F2C46B">B · ON REQUEST ONLY</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;font-weight:800;line-height:1.15">Placement from Kenya</span>
+<span style="color:#DCEBEE">Fair selection, German up to B1 with a maintenance allowance, visa, travel. Arrival package included in the first year. The course only starts once your place is reserved.</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:26px;font-weight:800"><span class="ph">{site.prices.placement}</span> <span style="font-size:15px;font-weight:600;color:#DCEBEE">per trainee · 40 / 40 / 20</span></span>
+<span style="margin-top:auto;font-weight:700">Prices &amp; process ›</span>
+</a>
+</div>
+<p class="muted" style="margin:0;font-size:15px">Start 1 September 2027: only a few places left, with candidates who already have A2. Reserve by <span class="ph">{site.reservationDeadline}</span>.</p>
+</div>
+</section>
+
+<!-- Drei Säulen -->
+<section class="sec" style="background:var(--tint)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:720px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">The three pillars</p>
+<h2 class="h2">What we stand for.</h2>
+</div>
+<div class="grid3">
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div class="icon" style="background:var(--petrolSoft);color:var(--petrol)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></div>
+<h3 class="h3">Fair &amp; open</h3>
+<p class="muted" style="margin:0">Applicants never pay. Employers know every price up front – no small print.</p>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div class="icon" style="background:var(--terraSoft);color:var(--terra)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><path d="M15 14.5c3 0 6 2 6 5.5"></path></svg></div>
+<h3 class="h3">Peer-to-peer integration</h3>
+<p class="muted" style="margin:0">Personal mentors from the Kenyan community, right in German cities.</p>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div class="icon" style="background:var(--goldSoft);color:#6B4A0C"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"></path><path d="M6 10v10h12V10"></path><path d="M10 20v-5h4v5"></path></svg></div>
+<h3 class="h3">Lasting ties</h3>
+<p class="muted" style="margin:0">People who put down roots locally stay. That relieves facilities and keeps skilled staff in the workplace.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Für wen -->
+<section class="sec">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:720px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Your way in</p>
+<h2 class="h2">Who we are here for.</h2>
+</div>
+<div class="grid3">
+<a href="/fuer-betriebe/" style="text-decoration:none;color:#FFFFFF;background:var(--petrol);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:280px;box-sizing:border-box">
+<span style="font-size:14px;font-weight:600;color:#CFE3E7">Facilities, nursing schools, associations</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;line-height:1.2">You provide the professional guidance. We handle everyday life.</span>
+<span style="margin-top:auto;font-weight:600">To the cooperation ›</span>
+</a>
+<a href="/fuer-bewerber/" style="text-decoration:none;color:#FFFFFF;background:var(--terra);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:280px;box-sizing:border-box">
+<span style="font-size:14px;font-weight:600;color:#F8E2D8">Applicants from Kenya</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;line-height:1.2">Supported free of charge – from the first call to arrival.</span>
+<span style="margin-top:auto;font-weight:600">Apply · <span lang="en">Bewerben</span> ›</span>
+</a>
+<a href="/peer-netzwerk/" style="text-decoration:none;color:var(--ink);background:var(--goldSoft);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:280px;box-sizing:border-box">
+<span style="font-size:14px;font-weight:600;color:#6B4A0C">Kenyan community in Germany</span>
+<span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;line-height:1.2">Become a local supporter in your city.</span>
+<span style="margin-top:auto;font-weight:600;color:var(--petrol)">Join in ›</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- Vier Phasen -->
+<section class="sec" style="background:var(--sand)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div style="max-width:760px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Support in four phases</p>
+<h2 class="h2">From the first call to your own network.</h2>
+</div>
+<ol class="grid4" style="list-style:none;margin:0;padding:0">
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--terra);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:var(--terra)">01 · Before arrival</span><strong style="font-size:19px">Pre-Arrival</strong><span class="muted">Get-to-know-you calls, clarify expectations, prepare for everyday life and culture.</span></li>
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--petrol);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:var(--petrol)">02 · First 14 days</span><strong style="font-size:19px">Arrival &amp; authorities</strong><span class="muted">Pick-up, registration office, immigration office, bank and health insurance.</span></li>
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--petrol);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:var(--petrol)">03 · Months 1–6</span><strong style="font-size:19px">Everyday life &amp; community</strong><span class="muted">Local meetups, housing questions, leisure and clubs against homesickness.</span></li>
+<li style="display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--gold);padding-top:18px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:800;color:#6B4A0C">04 · Ongoing</span><strong style="font-size:19px">Cultural bridge</strong><span class="muted">A contact person for misunderstandings, before conflicts escalate.</span></li>
+</ol>
+<a href="/peer-netzwerk/" style="font-weight:600">How the buddy system works ›</a>
+</div>
+</section>
+
+<!-- Erfahrung -->
+<section class="sec">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div class="photo" role="img" aria-label="Placeholder for a photo" style="flex:1 1 400px;min-height:380px">Photo from the pilot project “Pflege ya Mbele” (with consent)</div>
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<p class="eyebrow">Proven in practice</p>
+<h2 class="h2">Grown out of “Pflege ya Mbele”.</h2>
+<p style="margin:0" class="muted">Our network grew out of a regional pilot project in Upper Franconia. The most important lesson: professional onboarding alone is not enough. Dropout or success is decided by help with authorities, a home of one's own, and social connection.</p>
+<p style="margin:0" class="muted">What worked there, we now offer to every employer – first in Upper Franconia.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px">
+<a href="/ueber-uns/" style="font-weight:600">More about us ›</a>
+<a href="https://www.frankenpost.de/inhalt.projekt-pflege-azubis-aus-kenia-fuers-hofer-land.d92c781c-609c-4d98-875c-8521fca062a9.html" style="font-weight:600">Frankenpost, 5 Sept 2025 ›</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Referenzen -->
+<section class="sec" style="background:var(--tint)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between">
+<div style="max-width:720px;display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Proof, not brochures</p>
+<h2 class="h2">Don't ask us. Ask the care homes.</h2>
+<p class="lead">Kenyan trainees are already learning in these facilities today. We are happy to put you in touch.</p>
+</div>
+<a class="btn btn-petrol" href="/fuer-betriebe/">Contact a reference</a>
+</div>
+<div class="grid3">
+<div class="card" style="display:flex;flex-direction:column;gap:10px"><div role="img" aria-label="Placeholder for the facility's logo" style="height:48px;width:140px;border-radius:10px;background:var(--tint);border:1px dashed #9FB0B4"></div><strong style="font-size:18px"><span class="ph">[Facility, place]</span></strong><span class="muted" style="font-size:15px"><span class="ph">[x]</span> trainees from Kenya since <span class="ph">[year]</span></span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px"><div role="img" aria-label="Placeholder for the facility's logo" style="height:48px;width:140px;border-radius:10px;background:var(--tint);border:1px dashed #9FB0B4"></div><strong style="font-size:18px"><span class="ph">[Facility, place]</span></strong><span class="muted" style="font-size:15px"><span class="ph">[x]</span> trainees from Kenya since <span class="ph">[year]</span></span></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px"><div role="img" aria-label="Placeholder for the facility's logo" style="height:48px;width:140px;border-radius:10px;background:var(--tint);border:1px dashed #9FB0B4"></div><strong style="font-size:18px"><span class="ph">[Facility, place]</span></strong><span class="muted" style="font-size:15px"><span class="ph">[x]</span> trainees from Kenya since <span class="ph">[year]</span></span></div>
+</div>
+<p class="muted" style="margin:0;font-size:14px">Facilities are only named with their written consent.</p>
+</div>
+</section>
+
+<!-- Abschluss -->
+<section style="background:var(--petrol);color:#FFFFFF">
+<div class="wrap" style="padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h2 class="h2">Together, we make sure nursing staff stay.</h2>
+<p style="margin:0;color:#CFE3E7;font-size:18px">A no-obligation conversation is enough to start.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-white" href="/fuer-betriebe/">Book a cooperation call</a>
+<a class="btn btn-ghost" href="/fuer-betriebe/">Request the info pack</a>
+</div>
+</div>
+</section>
+</div>
+
+<style is:global>
+.h1{font-size:clamp(40px,6vw,68px);line-height:1.04;font-weight:800}
+.btn-white{background:#FFFFFF;color:var(--petrol2)!important}
+.btn-ghost{background:transparent;color:#FFFFFF!important;border:1.5px solid #FFFFFF}
+.icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.photo{border-radius:24px;background:repeating-linear-gradient(135deg,#EEF4F5 0 14px,#E5EEF0 14px 28px);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink2);font-size:15px;padding:32px;box-sizing:border-box}
+</style>
+
+<script>
+  import '../scripts/forms.ts';
+</script>
+</Base>

@@ -1,0 +1,6 @@
+---
+// Inline bilingual text. Which one shows is decided by CSS on <html data-ui-lang>.
+interface Props { de: string; en: string }
+const { de, en } = Astro.props;
+---
+<span data-lang="de">{de}</span><span data-lang="en">{en}</span>

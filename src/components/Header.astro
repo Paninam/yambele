@@ -1,0 +1,69 @@
+---
+import { site } from '../data/site';
+import Bi from './Bi.astro';
+
+const path = Astro.url.pathname;
+const links = [
+  { href: '/', de: 'Start', en: 'Home' },
+  { href: '/ueber-uns/', de: 'Über uns', en: 'About us' },
+  { href: '/ankommen-und-bleiben/', de: 'Ankommen & Bleiben', en: 'Arriving & Staying' },
+  { href: '/so-funktionierts/', de: 'So funktioniert’s', en: 'How it works' },
+  { href: '/fuer-betriebe/', de: 'Für Betriebe', en: 'For employers' },
+];
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+
+<header class="nav site-header">
+  <div class="wrap site-header__bar">
+    <a href="/" class="brand">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="11" fill="#0D5562"></rect>
+        <path d="M12 11 L21 20 L12 29" fill="none" stroke="#D4A23C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M20 11 L29 20 L20 29" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">{site.name}</span>
+        <span class="brand__tag"><Bi de={site.tagline} en="Arriving & Staying · from Hof" /></span>
+      </span>
+    </a>
+
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-btn__bars" aria-hidden="true"></span>
+      <Bi de="Menü" en="Menu" />
+    </button>
+
+    <nav id="site-nav" aria-label="Hauptmenü" data-label-en="Main menu" class="site-nav">
+      {links.map((l) => (
+        <a class="lnk" href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>
+          <Bi de={l.de} en={l.en} />
+        </a>
+      ))}
+      <a class="lnk" href="/fuer-bewerber/" aria-current={isCurrent('/fuer-bewerber/') ? 'page' : undefined}>
+        <span data-lang="de">Für Bewerber · <span lang="en">Applicants</span></span>
+        <span data-lang="en">Applicants · <span lang="de">Bewerber</span></span>
+      </a>
+      <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+        <button type="button" data-set-lang="de" aria-pressed="true" lang="de" title="Deutsch">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+      </div>
+      <a class="btn btn-petrol btn-sm" href="/fuer-betriebe/#kontakt"><Bi de="Kontakt" en="Contact" /></a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.menu-btn');
+  const nav = document.getElementById('site-nav');
+  btn?.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    nav?.classList.toggle('is-open', open);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav?.classList.contains('is-open')) {
+      nav.classList.remove('is-open');
+      btn?.setAttribute('aria-expanded', 'false');
+      btn?.focus();
+    }
+  });
+</script>
