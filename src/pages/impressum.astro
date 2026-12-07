@@ -2,6 +2,12 @@
 import Legal from '../layouts/Legal.astro';
 ---
 
-<Legal title="Impressum" description="Anbieterkennzeichnung von YaMbele Network.">
-  <p class="muted">Angaben nach § 5 DDG: Name und Anschrift der Rechtsträger, Vertretungsberechtigte, Registergericht und Registernummern, Kontakt, <span class="ph">[Umsatzsteuer-ID, falls vorhanden]</span>, Verantwortliche für den Inhalt.</p>
+<Legal
+  title="Impressum"
+  titleEn="Legal notice"
+  description="Anbieterkennzeichnung von YaMbele Network."
+  descriptionEn="Provider identification of YaMbele Network."
+>
+  <p slot="de" class="muted">Angaben nach § 5 DDG: Name und Anschrift der Rechtsträger, Vertretungsberechtigte, Registergericht und Registernummern, Kontakt, <span class="ph">[Umsatzsteuer-ID, falls vorhanden]</span>, Verantwortliche für den Inhalt.</p>
+  <p slot="en" class="muted">Details under § 5 DDG: name and address of the legal entities, authorised representatives, register court and register numbers, contact, <span class="ph">[VAT ID, if any]</span>, person responsible for the content.</p>
 </Legal>

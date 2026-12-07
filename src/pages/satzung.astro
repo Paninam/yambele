@@ -2,6 +2,12 @@
 import Legal from '../layouts/Legal.astro';
 ---
 
-<Legal title="Satzung & Satzungszweck" description="Satzung und Satzungszweck des Vereins.">
-  <p class="muted"><span class="ph">[Wortlaut aus § 2 der Satzung einfügen]</span> · Satzung als PDF: <span class="ph">[folgt nach Eintragung]</span></p>
+<Legal
+  title="Satzung & Satzungszweck"
+  titleEn="Articles & purpose"
+  description="Satzung und Satzungszweck des Vereins."
+  descriptionEn="Articles of association and purpose of the association."
+>
+  <p slot="de" class="muted"><span class="ph">[Wortlaut aus § 2 der Satzung einfügen]</span> · Satzung als PDF: <span class="ph">[folgt nach Eintragung]</span></p>
+  <p slot="en" class="muted"><span class="ph">[insert wording from § 2 of the articles]</span> · Articles as PDF: <span class="ph">[to follow after registration]</span></p>
 </Legal>

@@ -1,5 +1,6 @@
 ---
 import { site } from '../data/site';
+import Bi from './Bi.astro';
 const { verein, ug, registerCourt, address, contact } = site;
 ---
 
@@ -8,25 +9,25 @@ const { verein, ug, registerCourt, address, contact } = site;
     <div class="grid4" style="gap:32px;align-items:start">
       <div style="display:flex;flex-direction:column;gap:12px">
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:19px">{site.name}</span>
-        <span style="font-size:14px;line-height:1.55;color:#C9DADD">Ankommen, Bleiben und faire Vermittlung für internationale Pflege-Azubis. Aus Hof – für Oberfranken und darüber hinaus.</span>
+        <span style="font-size:14px;line-height:1.55;color:#C9DADD"><Bi de="Ankommen, Bleiben und faire Vermittlung für internationale Pflege-Azubis. Aus Hof – für Oberfranken und darüber hinaus." en="Arriving, staying and fair placement for international nursing trainees. From Hof – for Upper Franconia and beyond." /></span>
       </div>
-      <nav aria-label="Seiten" style="display:flex;flex-direction:column;gap:8px;font-size:15px">
-        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9">SEITEN</span>
-        <a href="/ankommen-und-bleiben/">Ankommen &amp; Bleiben</a>
-        <a href="/so-funktionierts/">So funktioniert’s</a>
-        <a href="/ueber-uns/">Über uns &amp; Netzwerk</a>
-        <a href="/peer-netzwerk/">Peer-to-Peer-Netzwerk</a>
-        <a href="/fuer-betriebe/">Für Betriebe</a>
-        <a href="/fuer-bewerber/">Für Bewerber / <span lang="en">Applicants</span></a>
+      <nav aria-label="Seiten" data-label-en="Pages" style="display:flex;flex-direction:column;gap:8px;font-size:15px">
+        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9"><Bi de="SEITEN" en="PAGES" /></span>
+        <a href="/ankommen-und-bleiben/"><Bi de="Ankommen & Bleiben" en="Arriving & Staying" /></a>
+        <a href="/so-funktionierts/"><Bi de="So funktioniert’s" en="How it works" /></a>
+        <a href="/ueber-uns/"><Bi de="Über uns & Netzwerk" en="About us & network" /></a>
+        <a href="/peer-netzwerk/"><Bi de="Peer-to-Peer-Netzwerk" en="Peer-to-peer network" /></a>
+        <a href="/fuer-betriebe/"><Bi de="Für Betriebe" en="For employers" /></a>
+        <a href="/fuer-bewerber/"><span data-lang="de">Für Bewerber / <span lang="en">Applicants</span></span><span data-lang="en">For applicants / <span lang="de">Bewerber</span></span></a>
       </nav>
-      <nav aria-label="Rechtliches" style="display:flex;flex-direction:column;gap:8px;font-size:15px">
-        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9">RECHTLICHES</span>
-        <a href="/impressum/">Impressum</a>
-        <a href="/datenschutz/">Datenschutzerklärung</a>
-        <a href="/satzung/">Satzung &amp; Satzungszweck</a>
+      <nav aria-label="Rechtliches" data-label-en="Legal" style="display:flex;flex-direction:column;gap:8px;font-size:15px">
+        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9"><Bi de="RECHTLICHES" en="LEGAL" /></span>
+        <a href="/impressum/"><Bi de="Impressum" en="Legal notice" /></a>
+        <a href="/datenschutz/"><Bi de="Datenschutzerklärung" en="Privacy policy" /></a>
+        <a href="/satzung/"><Bi de="Satzung & Satzungszweck" en="Articles & purpose" /></a>
       </nav>
       <div style="display:flex;flex-direction:column;gap:8px;font-size:15px;color:#C9DADD">
-        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9">KONTAKT</span>
+        <span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FC2C9"><Bi de="KONTAKT" en="CONTACT" /></span>
         <span class="ph">{contact.email}</span>
         <span class="ph">{contact.phone}</span>
       </div>
@@ -34,8 +35,8 @@ const { verein, ug, registerCourt, address, contact } = site;
     <div style="border-top:1px solid #2C6570;padding-top:20px;font-size:13px;color:#C9DADD;display:flex;flex-wrap:wrap;gap:8px 24px">
       <span><span class="ph">{verein.name}</span> e. V. · VR <span class="ph">{verein.register}</span></span>
       <span>YaMbele <span class="ph">{ug.name}</span> UG (haftungsbeschränkt) · HRB <span class="ph">{ug.register}</span></span>
-      <span>Vorstand: <span class="ph">{verein.board}</span> · Geschäftsführung UG: <span class="ph">{ug.management}</span></span>
-      <span>Registergericht: <span class="ph">{registerCourt}</span></span>
+      <span><Bi de="Vorstand:" en="Board:" /> <span class="ph">{verein.board}</span> · <Bi de="Geschäftsführung UG:" en="UG management:" /> <span class="ph">{ug.management}</span></span>
+      <span><Bi de="Registergericht:" en="Register court:" /> <span class="ph">{registerCourt}</span></span>
       <span><span class="ph">{address}</span></span>
     </div>
   </div>

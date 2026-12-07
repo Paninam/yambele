@@ -2,6 +2,12 @@
 import Legal from '../layouts/Legal.astro';
 ---
 
-<Legal title="Datenschutzerklärung" description="Datenschutzerklärung von YaMbele Network.">
-  <p class="muted">Hier gehören hin: Verantwortliche, Zwecke und Rechtsgrundlagen der Verarbeitung (Kontakt-, Bewerbungs- und Supporter-Formulare), Empfänger, Speicherdauer, Betroffenenrechte, Beschwerderecht bei der Aufsichtsbehörde. Schriften werden lokal ausgeliefert; es werden keine externen Schrift-Dienste geladen.</p>
+<Legal
+  title="Datenschutzerklärung"
+  titleEn="Privacy policy"
+  description="Datenschutzerklärung von YaMbele Network."
+  descriptionEn="Privacy policy of YaMbele Network."
+>
+  <p slot="de" class="muted">Hier gehören hin: Verantwortliche, Zwecke und Rechtsgrundlagen der Verarbeitung (Kontakt-, Bewerbungs- und Supporter-Formulare), Empfänger, Speicherdauer, Betroffenenrechte, Beschwerderecht bei der Aufsichtsbehörde. Schriften werden lokal ausgeliefert; es werden keine externen Schrift-Dienste geladen.</p>
+  <p slot="en" class="muted">To be added here: controllers, purposes and legal bases of processing (contact, application and supporter forms), recipients, retention period, data subject rights, right to complain to the supervisory authority. Fonts are served locally; no external font services are loaded.</p>
 </Legal>

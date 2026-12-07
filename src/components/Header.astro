@@ -1,17 +1,15 @@
 ---
 import { site } from '../data/site';
+import Bi from './Bi.astro';
 
 const path = Astro.url.pathname;
 const links = [
-  { href: '/', label: 'Start' },
-  { href: '/ueber-uns/', label: 'Über uns' },
-  { href: '/ankommen-und-bleiben/', label: 'Ankommen & Bleiben' },
-  { href: '/so-funktionierts/', label: 'So funktioniert’s' },
-  { href: '/fuer-betriebe/', label: 'Für Betriebe' },
-  { href: '/fuer-bewerber/', label: 'Für Bewerber · ', en: 'Applicants' },
+  { href: '/', de: 'Start', en: 'Home' },
+  { href: '/ueber-uns/', de: 'Über uns', en: 'About us' },
+  { href: '/ankommen-und-bleiben/', de: 'Ankommen & Bleiben', en: 'Arriving & Staying' },
+  { href: '/so-funktionierts/', de: 'So funktioniert’s', en: 'How it works' },
+  { href: '/fuer-betriebe/', de: 'Für Betriebe', en: 'For employers' },
 ];
-// Only the applicants page has English content; elsewhere EN links there.
-const hasEnglish = path.startsWith('/fuer-bewerber');
 const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 ---
 
@@ -25,35 +23,30 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
       </svg>
       <span class="brand__text">
         <span class="brand__name">{site.name}</span>
-        <span class="brand__tag">{site.tagline}</span>
+        <span class="brand__tag"><Bi de={site.tagline} en="Arriving & Staying · from Hof" /></span>
       </span>
     </a>
 
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-btn__bars" aria-hidden="true"></span>
-      Menü
+      <Bi de="Menü" en="Menu" />
     </button>
 
-    <nav id="site-nav" aria-label="Hauptmenü" class="site-nav">
+    <nav id="site-nav" aria-label="Hauptmenü" data-label-en="Main menu" class="site-nav">
       {links.map((l) => (
         <a class="lnk" href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>
-          {l.label}{l.en && <span lang="en">{l.en}</span>}
+          <Bi de={l.de} en={l.en} />
         </a>
       ))}
+      <a class="lnk" href="/fuer-bewerber/" aria-current={isCurrent('/fuer-bewerber/') ? 'page' : undefined}>
+        <span data-lang="de">Für Bewerber · <span lang="en">Applicants</span></span>
+        <span data-lang="en">Applicants · <span lang="de">Bewerber</span></span>
+      </a>
       <div class="lang-toggle" role="group" aria-label="Sprache / Language">
-        {hasEnglish ? (
-          <>
-            <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
-            <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-          </>
-        ) : (
-          <>
-            <a href={path} aria-pressed="true" aria-current="true" lang="de" hreflang="de">DE</a>
-            <a href="/fuer-bewerber/?lang=en" aria-pressed="false" lang="en" hreflang="en">EN</a>
-          </>
-        )}
+        <button type="button" data-set-lang="de" aria-pressed="true" lang="de" title="Deutsch">DE</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
       </div>
-      <a class="btn btn-petrol btn-sm" href="/fuer-betriebe/#kontakt">Kontakt</a>
+      <a class="btn btn-petrol btn-sm" href="/fuer-betriebe/#kontakt"><Bi de="Kontakt" en="Contact" /></a>
     </nav>
   </div>
 </header>

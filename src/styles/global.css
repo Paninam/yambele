@@ -97,8 +97,8 @@ img,svg{max-width:100%}
 
 /* Language toggle (applicants page) */
 .lang-toggle{display:inline-flex;border:1.5px solid var(--petrol);border-radius:12px;padding:3px;gap:3px}
-.lang-toggle button,.lang-toggle a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:38px;min-width:52px;border:0;border-radius:9px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;background:transparent;color:var(--ink)}
-.lang-toggle button[aria-pressed="true"],.lang-toggle a[aria-pressed="true"]{background:var(--petrol);color:#FFFFFF}
+.lang-toggle button{min-height:38px;min-width:52px;border:0;border-radius:9px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;background:transparent;color:var(--ink)}
+.lang-toggle button[aria-pressed="true"]{background:var(--petrol);color:#FFFFFF}
 
 /* Forms */
 .form-status:empty{display:none}
@@ -112,7 +112,7 @@ img,svg{max-width:100%}
 }
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 
-/* Applicants page: German by default, English when html[data-ui-lang="en"] (set before paint). */
+/* Bilingual content: German by default; English when <html data-ui-lang="en"> (set before first paint). */
 [data-lang="en"]{display:none}
-html[data-ui-lang="en"] [data-lang="en"]{display:block}
+html[data-ui-lang="en"] [data-lang="en"]{display:revert}
 html[data-ui-lang="en"] [data-lang="de"]{display:none}

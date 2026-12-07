@@ -6,19 +6,10 @@ import { site } from '../data/site';
 <Base
   title="Für Bewerber – Applicants"
   description="Pflege lernen in Deutschland. Du zahlst nie. Learn nursing in Germany – you never pay. Deutsch / English."
+  titleEn="For applicants"
+  descriptionEn="Learn nursing in Germany. You never pay. Support from the first call to your first day on the ward."
+  autoLang
 >
-  <script is:inline slot="head">
-    // Pick the language before first paint (no flash): ?lang= > saved choice > browser language. Default German.
-    (function () {
-      var l = new URLSearchParams(location.search).get('lang');
-      if (l !== 'de' && l !== 'en') { try { l = localStorage.getItem('ym-lang'); } catch (e) {} }
-      if (l !== 'de' && l !== 'en') {
-        var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'de';
-        l = /^de(\b|-)/i.test(n) ? 'de' : 'en';
-      }
-      document.documentElement.dataset.uiLang = l;
-    })();
-  </script>
 
 <div data-lang="de" lang="de">
 <div>
@@ -202,9 +193,6 @@ import { site } from '../data/site';
 .h2{font-size:clamp(28px,3.6vw,40px);line-height:1.12;font-weight:800}
 </style>
 
-<script>
-  import '../scripts/lang.ts';
-</script>
 
 <script>
   import '../scripts/forms.ts';
